@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace the host below with your production domain.
+Sitemap: https://kesavaraja.example.com/sitemap.xml

@@ -1,0 +1,44 @@
+# =============================================================================
+# Kesavaraja Murugesan — Portfolio (CLASSIC / pre-redesign)
+#
+#   docker compose up -d --build   →   http://localhost:8090
+#
+# This is the dark "cards" design, kept alongside the bento redesign in
+# ../portfolio so the two can be run at the same time.
+#
+# Ports and names are deliberately different from ../portfolio/docker-compose.yml
+# so the two containers do not collide:
+#
+#   classic (this)   →  host 8090  ·  container kesavaraja-classic
+#   redesign         →  host 8686  ·  container kesavaraja-portfolio
+#
+# TLS is expected to terminate upstream (e.g. a Cloudflare Tunnel pointing at
+# http://localhost:8090).
+# =============================================================================
+
+services:
+  portfolio-classic:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: kesavaraja-portfolio-classic:latest
+    container_name: kesavaraja-classic
+
+    restart: unless-stopped
+
+    ports:
+      - "8090:80"
+
+    environment:
+      - TZ=Asia/Kolkata
+
+    # Uses busybox wget, which is present in nginx:alpine.
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+    security_opt:
+      - no-new-privileges:true
