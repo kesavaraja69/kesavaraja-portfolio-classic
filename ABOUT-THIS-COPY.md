@@ -11,7 +11,7 @@ It is accurate here. It does **not** describe the current site.
 | | This folder | `../portfolio` |
 | --- | --- | --- |
 | Design | dark cards | bento grid |
-| Docker port | **8090** | 8686 |
+| Docker port | **8585** | 8686 |
 | Dev server | **5174** | 5173 |
 | Preview | **4174** | 4173 |
 | Container | `kesavaraja-classic` | `kesavaraja-portfolio` |
@@ -25,7 +25,7 @@ ports without changing the other's.
 
 ```bash
 # Docker
-docker compose up -d --build        # → http://localhost:8090
+docker compose up -d --build        # → http://localhost:8585
 
 # Or locally
 npm run dev                          # → http://localhost:5174

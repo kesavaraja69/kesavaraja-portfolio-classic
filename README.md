@@ -7,7 +7,7 @@ Dark, restrained, mobile-first. Built as a static single-page application and
 served by Nginx from a multi-stage Docker image, so deployment is one command.
 
 ```
-docker compose up -d --build   →   http://localhost:8090
+docker compose up -d --build   →   http://localhost:8585
 ```
 
 ---
@@ -152,7 +152,7 @@ docker compose up -d --build
 
 ### Website
 
-<http://localhost:8090>
+<http://localhost:8585>
 
 ### How the image is built
 
@@ -381,7 +381,7 @@ The container speaks plain HTTP and is designed to sit behind a
 TLS-terminating proxy. Point the tunnel at:
 
 ```
-http://localhost:8090
+http://localhost:8585
 ```
 
 Notes:
@@ -459,7 +459,7 @@ deliberate, scoped trade-off.
 `package-lock.json` must be committed and in sync with `package.json`. Run
 `npm install` locally and commit the lockfile.
 
-**Port 8090 is already in use**
+**Port 8585 is already in use**
 Change the host side of the mapping in `docker-compose.yml`:
 `- "9090:80"` — the container port stays `80`.
 

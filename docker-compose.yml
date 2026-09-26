@@ -1,7 +1,7 @@
 # =============================================================================
 # Kesavaraja Murugesan — Portfolio (CLASSIC / pre-redesign)
 #
-#   docker compose up -d --build   →   http://localhost:8090
+#   docker compose up -d --build   →   http://localhost:8585
 #
 # This is the dark "cards" design, kept alongside the bento redesign in
 # ../portfolio so the two can be run at the same time.
@@ -9,11 +9,11 @@
 # Ports and names are deliberately different from ../portfolio/docker-compose.yml
 # so the two containers do not collide:
 #
-#   classic (this)   →  host 8090  ·  container kesavaraja-classic
+#   classic (this)   →  host 8585  ·  container kesavaraja-classic
 #   redesign         →  host 8686  ·  container kesavaraja-portfolio
 #
 # TLS is expected to terminate upstream (e.g. a Cloudflare Tunnel pointing at
-# http://localhost:8090).
+# http://localhost:8585).
 # =============================================================================
 
 services:
@@ -27,7 +27,7 @@ services:
     restart: unless-stopped
 
     ports:
-      - "8090:80"
+      - "8585:80"
 
     environment:
       - TZ=Asia/Kolkata
