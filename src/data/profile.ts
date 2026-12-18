@@ -47,7 +47,7 @@ export const profile = {
     headingHighlight: 'engineering meets experience',
     headingTrail: '.',
     paragraphs: [
-      'I am a mobile application developer with around three years of experience building and maintaining Flutter applications for Android and iOS. My work covers the whole delivery path — interface, business logic, API integration, local data and the debugging that ties them together.',
+      'I am a mobile application developer with three years of professional experience building and maintaining Flutter applications for Android and iOS, through full-time and part-time roles ending in November 2025. My work covers the whole delivery path — interface, business logic, API integration, local data and the debugging that ties them together.',
       'Most of that time has been spent in Dart and Flutter, using BLoC and Provider to keep state predictable and Clean Architecture principles to keep codebases maintainable. I care about the parts users never see: reliable data flows, sensible component boundaries and application behaviour that holds up in production.',
       'Alongside mobile work I integrate REST APIs and WebSockets, and I am comfortable on the service side with Node.js, TypeScript and relational or document databases. That helps me debug integration problems end to end rather than stopping at the client boundary.',
     ],
@@ -59,7 +59,7 @@ export const profile = {
    * add download counts, ratings, client counts or revenue figures.
    */
   stats: [
-    { value: '3+', label: 'Years in mobile', detail: 'Application development and integration' },
+    { value: '3', label: 'Years in mobile', detail: 'Full-time and part-time roles, 2022–2025' },
     { value: '5', label: 'Published apps', detail: 'On the current Google Play profile' },
     { value: 'Android + iOS', label: 'Platforms', detail: 'Flutter and Dart across both' },
     { value: 'Flutter / Dart', label: 'Primary focus', detail: 'Architecture, UI and performance' },
