@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-# Replace the host below with your production domain.
-Sitemap: https://kesavaraja.example.com/sitemap.xml
+# Production domain: https://kesavaraja-portfolio.dftacademy.in/
+Sitemap: https://kesavaraja-portfolio.dftacademy.in/sitemap.xml

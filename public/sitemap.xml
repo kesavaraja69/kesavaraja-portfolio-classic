@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Replace https://kesavaraja.example.com with your production domain.
-  See README → "Set your domain".
+  Production domain: https://kesavaraja-portfolio.dftacademy.in/
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://kesavaraja.example.com/</loc>
+    <loc>https://kesavaraja-portfolio.dftacademy.in/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>

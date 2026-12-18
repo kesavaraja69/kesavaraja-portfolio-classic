@@ -168,25 +168,23 @@ Only the compiled output reaches the final image — no source, no
 
 ---
 
-## Set your domain
+## Domain
 
-The project ships with the reserved placeholder host
-`https://kesavaraja.example.com`. Replace it before deploying so canonical URLs,
-Open Graph tags, the sitemap and robots.txt all point at your real site.
+The production domain is `https://kesavaraja-portfolio.dftacademy.in/`. It is
+set in three files so canonical URLs, Open Graph tags, the sitemap and
+robots.txt all point at the live site:
 
-Three files to update:
-
-| File                      | What to change                              |
-| ------------------------- | ------------------------------------------- |
+| File                      | What is set                                  |
+| ------------------------- | -------------------------------------------- |
 | `index.html`              | `<link rel="canonical">`, `og:url`, `og:image`, `twitter:image`, JSON-LD `url` |
-| `public/sitemap.xml`      | `<loc>`                                     |
-| `public/robots.txt`       | `Sitemap:` line                             |
+| `public/sitemap.xml`      | `<loc>`                                      |
+| `public/robots.txt`       | `Sitemap:` line                              |
 
-One-liner:
+If the domain changes, update the same places:
 
 ```bash
-grep -rl 'kesavaraja.example.com' index.html public \
-  | xargs sed -i '' 's|kesavaraja\.example\.com|your-domain.com|g'
+grep -rl 'kesavaraja-portfolio.dftacademy.in' index.html public \
+  | xargs sed -i '' 's|kesavaraja-portfolio\.dftacademy\.in|your-domain.com|g'
 ```
 
 (On Linux, use `sed -i` without the `''` argument.)
@@ -196,13 +194,12 @@ changes.
 
 ### Open Graph image
 
-`public/og-image.svg` is the design source. Most social platforms do **not**
-render SVG for `og:image`, so export a PNG before launch:
+`public/og-image.svg` is the design source and `public/og-image.png` is the
+exported 1200 × 630 image used by `og:image` and `twitter:image`.
 
-1. Open `public/og-image.svg` in a browser or design tool.
-2. Export at **1200 × 630** as `public/og-image.png`.
-3. Change the `og:image` and `twitter:image` values in `index.html` to
-   `/og-image.png`.
+If the design changes, open `public/og-image.svg`, export at **1200 × 630**
+over `public/og-image.png`, and keep the URLs in `index.html` pointed at
+`https://kesavaraja-portfolio.dftacademy.in/og-image.png`.
 
 ---
 
