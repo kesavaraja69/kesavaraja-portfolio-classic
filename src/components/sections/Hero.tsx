@@ -36,8 +36,8 @@ function useHeroWords() {
 }
 
 const flagship = findProject('thiruvasagam') ?? projects[0];
-const chess = findProject('chess-champion') ?? projects[0];
-const community = findProject('bindaz-boy') ?? projects[0];
+const housecare = findProject('housecare') ?? projects[0];
+const scrolless = findProject('scrolless') ?? projects[0];
 
 /** Floating technology labels around the device composition. */
 const FLOATING_TECH = [
@@ -139,9 +139,13 @@ export function Hero() {
               </ExternalLink>
 
               {profile.resume.enabled ? (
-                <a href={profile.resume.href} className="btn btn-ghost" download>
+                <ExternalLink
+                  href={profile.resume.href}
+                  className="btn btn-ghost"
+                  aria-label={`${profile.resume.label} (opens in a new tab)`}
+                >
                   {profile.resume.label}
-                </a>
+                </ExternalLink>
               ) : null}
             </motion.div>
 
@@ -210,17 +214,17 @@ export function Hero() {
                 }}
               />
 
-              {/* Left device — Chess Champion Pro */}
+              {/* Left device — HouseCare */}
               <div className="absolute left-0 z-0 hidden -translate-y-2 rotate-[-9deg] md:block">
-                <DeviceMockup size="sm" glow={chess.accent.glow}>
-                  <ProjectScreen project={chess} priority />
+                <DeviceMockup size="sm" glow={housecare.accent.glow}>
+                  <ProjectScreen project={housecare} priority />
                 </DeviceMockup>
               </div>
 
-              {/* Right device — Bindaz Boy */}
+              {/* Right device — Scrolless */}
               <div className="absolute right-0 z-0 hidden translate-y-3 rotate-[9deg] md:block">
-                <DeviceMockup size="sm" glow={community.accent.glow}>
-                  <ProjectScreen project={community} priority />
+                <DeviceMockup size="sm" glow={scrolless.accent.glow}>
+                  <ProjectScreen project={scrolless} priority />
                 </DeviceMockup>
               </div>
 

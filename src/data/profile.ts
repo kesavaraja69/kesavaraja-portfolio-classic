@@ -60,23 +60,21 @@ export const profile = {
    */
   stats: [
     { value: '3+', label: 'Years in mobile', detail: 'Application development and integration' },
-    { value: '3', label: 'Published apps', detail: 'On the current Google Play profile' },
+    { value: '5', label: 'Published apps', detail: 'On the current Google Play profile' },
     { value: 'Android + iOS', label: 'Platforms', detail: 'Flutter and Dart across both' },
     { value: 'Flutter / Dart', label: 'Primary focus', detail: 'Architecture, UI and performance' },
   ],
 
   /**
-   * Résumé / CV button.
+   * Résumé / CV link.
    *
-   * Set `enabled: true` only after you have placed the PDF at
-   *   public/resume/Kesavaraja-Murugesan-Resume.pdf
-   * While `enabled` is false the button is not rendered at all, so the site
-   * never shows a broken "Download CV" call to action.
+   * Hosted on Google Drive and opened in a new tab from the hero and contact
+   * sections. Set `enabled: false` to hide the button everywhere.
    */
   resume: {
-    enabled: false,
-    href: '/resume/Kesavaraja-Murugesan-Resume.pdf',
-    label: 'Download CV',
+    enabled: true,
+    href: 'https://drive.google.com/drive/folders/10bXeCOSVSjuxkTu9Hlo0kTp5Ueo7C1sJ?usp=sharing',
+    label: 'View CV',
   },
 };
 

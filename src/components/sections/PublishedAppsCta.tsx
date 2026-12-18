@@ -39,8 +39,8 @@ export function PublishedAppsCta() {
               </h2>
 
               <p className="mt-5 max-w-xl text-[0.9375rem] leading-relaxed text-muted sm:text-base">
-                These are live products on Google Play — built, shipped and maintained with Flutter
-                and Dart.
+                Five live products on Google Play — from a digital wellbeing app to a home-care
+                tracker — built, shipped and maintained with Flutter and Dart.
               </p>
 
               <ExternalLink

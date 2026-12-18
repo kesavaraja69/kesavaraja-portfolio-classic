@@ -351,6 +351,217 @@ function GalleryScreen({ accent }: { accent: ProjectAccent }) {
   );
 }
 
+/** HouseCare — home overview dashboard. */
+function HomeCareScreen({ accent }: { accent: ProjectAccent }) {
+  return (
+    <div
+      className="flex h-full flex-col px-3 pt-2.5 pb-2.5"
+      style={{ backgroundImage: `linear-gradient(180deg, ${accent.from}14 0%, rgba(7,9,13,0) 38%)` }}
+    >
+      {/* Header */}
+      <div className="flex items-center gap-1.5">
+        <Block className="size-4 rounded-[5px]" />
+        <div className="flex flex-col gap-1">
+          <Line w="46px" className="h-[3px] bg-white/30" />
+          <Line w="62px" className="h-[2px]" />
+        </div>
+        <span
+          className="ml-auto size-3.5 rounded-full"
+          style={{ background: `${accent.from}26`, border: `1px solid ${accent.from}40` }}
+        />
+        <span className="size-3.5 rounded-full bg-white/[0.06]" />
+      </div>
+
+      {/* Greeting card */}
+      <div className="mt-2.5 flex items-center justify-between rounded-lg border border-white/[0.06] bg-white/[0.025] p-2.5">
+        <div className="flex flex-col gap-1.5">
+          <Line w="64px" className="h-[3px] bg-white/25" />
+          <Line w="46px" className="h-[2px]" />
+        </div>
+        <span
+          className="size-5 rounded-full"
+          style={{ background: `linear-gradient(140deg, ${accent.from}, ${accent.to})`, opacity: 0.85 }}
+        />
+      </div>
+
+      {/* Overview tiles */}
+      <div className="mt-2.5 grid grid-cols-2 gap-1.5">
+        {[0, 1, 2, 3].map((index) => (
+          <div
+            key={index}
+            className="flex flex-col gap-1.5 rounded-lg border p-2"
+            style={{
+              borderColor: `${accent.from}22`,
+              background: `linear-gradient(150deg, ${accent.from}1A, rgba(255,255,255,0.015))`,
+            }}
+          >
+            <div className="flex items-center justify-between">
+              <span
+                className="h-3 w-4 rounded-sm"
+                style={{ background: `${accent.from}${index === 1 ? 'A0' : 'C0'}` }}
+              />
+              <span className="size-3.5 rounded-full" style={{ background: `${accent.from}30` }} />
+            </div>
+            <Line w="70%" className="h-[2px]" />
+            <Line w="50%" className="h-[2px]" />
+          </div>
+        ))}
+      </div>
+
+      {/* Quick actions */}
+      <div className="mt-2.5 grid grid-cols-3 gap-1.5">
+        {[0, 1, 2].map((index) => (
+          <div
+            key={index}
+            className="flex flex-col items-center gap-1.5 rounded-lg border border-white/[0.05] bg-white/[0.02] py-2"
+          >
+            <span className="size-3 rounded-full" style={{ background: `${accent.from}40` }} />
+            <Line w="26px" className="h-[2px]" />
+          </div>
+        ))}
+      </div>
+
+      {/* Bottom navigation */}
+      <div className="mt-auto flex items-center justify-around rounded-full bg-white/[0.045] py-2">
+        {[0, 1, 2, 3, 4].map((index) => (
+          <span
+            key={index}
+            className="rounded-full"
+            style={{
+              width: index === 2 ? '16px' : '6px',
+              height: '6px',
+              background: index === 0 || index === 2 ? accent.from : 'rgba(255,255,255,0.16)',
+            }}
+          />
+        ))}
+      </div>
+    </div>
+  );
+}
+
+/** Scrolless — digital wellbeing balance screen. */
+function WellbeingScreen({ accent }: { accent: ProjectAccent }) {
+  return (
+    <div
+      className="flex h-full flex-col px-3 pt-2.5 pb-2.5"
+      style={{ backgroundImage: `linear-gradient(180deg, ${accent.from}12 0%, rgba(7,9,13,0) 40%)` }}
+    >
+      {/* Header */}
+      <div className="flex items-center gap-1.5">
+        <span
+          className="size-4 rounded-full"
+          style={{ background: `linear-gradient(140deg, ${accent.from}, ${accent.to})` }}
+        />
+        <Line w="54px" className="h-[3px] bg-white/30" />
+        <span className="ml-auto size-4 rounded-full border border-white/10 bg-white/[0.04]" />
+        <span className="size-4 rounded-full border border-white/10 bg-white/[0.04]" />
+      </div>
+
+      {/* Headline */}
+      <div className="mt-3 flex flex-col gap-1.5">
+        <Line w="88%" className="h-[9px] rounded-[3px] bg-white/70" />
+        <Line w="70%" className="h-[9px] rounded-[3px] bg-white/70" />
+        <Line w="58%" className="mt-1 h-[2.5px]" />
+      </div>
+
+      {/* Today, by app */}
+      <div className="mt-2.5 flex items-center gap-2 rounded-lg border border-white/[0.06] bg-white/[0.025] p-2">
+        <span
+          className="flex size-6 items-center justify-center rounded-md"
+          style={{ background: `${accent.from}1F` }}
+        >
+          <span
+            className="ml-[1px] block size-0"
+            style={{
+              borderTop: '3px solid transparent',
+              borderBottom: '3px solid transparent',
+              borderLeft: `4px solid ${accent.from}`,
+            }}
+          />
+        </span>
+        <div className="flex flex-col gap-1.5">
+          <Line w="44px" className="h-[2.5px] bg-white/30" />
+          <Line w="60px" className="h-[2px]" />
+        </div>
+        <span className="ml-auto h-2 w-5 rounded-full" style={{ background: `${accent.from}30` }} />
+      </div>
+
+      {/* Balance card */}
+      <div
+        className="mt-2.5 flex flex-1 flex-col rounded-xl border p-3"
+        style={{
+          borderColor: `${accent.from}26`,
+          background: `linear-gradient(160deg, ${accent.from}16, rgba(255,255,255,0.02))`,
+        }}
+      >
+        <div className="flex items-center justify-between">
+          <div className="flex flex-col gap-1.5">
+            <Line w="52px" className="h-[3px] bg-white/30" />
+            <Line w="40px" className="h-[3px] bg-white/30" />
+          </div>
+          <span
+            className="rounded-full px-2 py-1"
+            style={{ background: `${accent.from}18`, border: `1px solid ${accent.from}30` }}
+          >
+            <Line w="34px" className="h-[2px]" />
+          </span>
+        </div>
+
+        <div className="mt-3 flex items-center justify-between">
+          <div className="flex flex-col gap-1.5">
+            <Line w="48px" className="h-[2px]" />
+            <span className="block h-9 w-14 rounded-md" style={{ background: `${accent.from}C0` }} />
+            <Line w="56px" className="h-[2px]" />
+          </div>
+          <span
+            className="flex size-16 items-center justify-center rounded-full"
+            style={{ border: `3px solid ${accent.from}30` }}
+          >
+            <span
+              className="size-8 rounded-full"
+              style={{
+                background: `linear-gradient(140deg, ${accent.from}, ${accent.to})`,
+                opacity: 0.85,
+              }}
+            />
+          </span>
+        </div>
+
+        <div className="mt-3 h-[3px] w-full rounded-full bg-white/10">
+          <span className="block h-full w-[18%] rounded-full" style={{ background: accent.from }} />
+        </div>
+
+        <div className="mt-3 flex items-center justify-between px-2">
+          <div className="flex flex-col items-center gap-1.5">
+            <span className="h-3 w-8 rounded-sm" style={{ background: `${accent.from}C0` }} />
+            <Line w="30px" className="h-[2px]" />
+          </div>
+          <span className="h-6 w-px bg-white/10" />
+          <div className="flex flex-col items-center gap-1.5">
+            <span className="h-3 w-8 rounded-sm bg-white/25" />
+            <Line w="30px" className="h-[2px]" />
+          </div>
+        </div>
+      </div>
+
+      {/* Bottom navigation */}
+      <div className="mt-2.5 flex items-center justify-around rounded-full bg-white/[0.045] py-2">
+        {[0, 1, 2].map((index) => (
+          <span
+            key={index}
+            className="rounded-[3px]"
+            style={{
+              width: index === 0 ? '18px' : '8px',
+              height: '5px',
+              background: index === 0 ? accent.from : 'rgba(255,255,255,0.16)',
+            }}
+          />
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export function AppPreview({ kind, accent, className }: AppPreviewProps) {
   return (
     <div
@@ -370,6 +581,8 @@ export function AppPreview({ kind, accent, className }: AppPreviewProps) {
         {kind === 'chess' ? <ChessScreen accent={accent} /> : null}
         {kind === 'feed' ? <FeedScreen accent={accent} /> : null}
         {kind === 'gallery' ? <GalleryScreen accent={accent} /> : null}
+        {kind === 'homecare' ? <HomeCareScreen accent={accent} /> : null}
+        {kind === 'wellbeing' ? <WellbeingScreen accent={accent} /> : null}
       </div>
     </div>
   );

@@ -40,7 +40,7 @@ docker compose up -d --build   →   http://localhost:8585
 - **About** — editorial narrative plus four factual statistic cards.
 - **Experience** — scroll-revealed vertical timeline (BenHive Technologies,
   Marberx Technologies).
-- **Selected Work** — four large project showcases with alternating
+- **Selected Work** — six large project showcases with alternating
   media/content layouts, device mockups, feature lists and Play Store links.
 - **Published applications CTA** — a premium block pointing at the Google Play
   developer profile.

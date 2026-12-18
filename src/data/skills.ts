@@ -30,7 +30,7 @@ export const skillGroups: SkillGroup[] = [
     description: 'Cross-platform application development with a Flutter-first toolkit.',
     icon: 'mobile',
     primary: true,
-    skills: ['Flutter', 'Dart', 'Android', 'iOS', 'Responsive UI', 'Custom Widgets'],
+    skills: ['Flutter', 'Dart', 'Android', 'iOS', 'Responsive UI', 'Custom Widgets', 'Local Notifications'],
   },
   {
     id: 'architecture',
@@ -58,7 +58,7 @@ export const skillGroups: SkillGroup[] = [
     title: 'Tools',
     description: 'Day-to-day environment for building, tracking and shipping work.',
     icon: 'tools',
-    skills: ['Git', 'Jira', 'Firebase', 'Linux', 'Android Studio', 'VS Code'],
+    skills: ['Git', 'Jira', 'Firebase', 'Google Mobile Ads', 'Play Billing', 'Linux', 'Android Studio', 'VS Code'],
   },
   {
     id: 'engineering',

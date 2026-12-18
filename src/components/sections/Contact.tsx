@@ -1,4 +1,4 @@
-import { Check, Copy, Mail, MapPin, Sparkles } from 'lucide-react';
+import { Check, Copy, FileText, Mail, MapPin, Sparkles } from 'lucide-react';
 import { profile } from '../../data/profile';
 import { linkedin } from '../../data/socials';
 import { useCopyToClipboard } from '../../hooks/useCopyToClipboard';
@@ -78,6 +78,17 @@ export function Contact() {
                   <LinkedInIcon className="size-4" />
                   LinkedIn
                 </ExternalLink>
+
+                {profile.resume.enabled ? (
+                  <ExternalLink
+                    href={profile.resume.href}
+                    className="btn btn-ghost"
+                    aria-label={`${profile.resume.label} (opens in a new tab)`}
+                  >
+                    <FileText className="size-4" aria-hidden="true" strokeWidth={1.75} />
+                    {profile.resume.label}
+                  </ExternalLink>
+                ) : null}
               </div>
 
               {/* Details */}

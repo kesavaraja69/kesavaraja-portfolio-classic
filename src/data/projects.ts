@@ -19,12 +19,14 @@
  *   thiruvasagam     real screenshot, Android system bar cropped
  *   chess-champion   phone screen extracted from the Play Store poster
  *   bindaz-boy       real screenshot, Android system bar cropped
+ *   housecare        phone screen cropped from the Play Store poster
+ *   scrolless        real screenshot, side margins trimmed
  *   flutter-gallery  none yet — abstract preview
  *
  * Google Play screenshots are deliberately NOT hot-linked.
  */
 
-export type PreviewKind = 'manuscript' | 'chess' | 'feed' | 'gallery';
+export type PreviewKind = 'manuscript' | 'chess' | 'feed' | 'gallery' | 'homecare' | 'wellbeing';
 
 export interface ProjectAccent {
   /** Gradient start — used inside the device preview. */
@@ -176,8 +178,87 @@ export const projects: Project[] = [
     screenshots: [],
   },
   {
-    slug: 'flutter-gallery',
+    slug: 'housecare',
     number: '04',
+    name: 'HouseCare',
+    category: 'Flutter Home-Care & Maintenance Application',
+    platform: 'Android',
+    tagline: 'Your home at a glance — tasks, reminders, assets and spending in one place.',
+    description:
+      'An offline-first Flutter home-care and maintenance tracker that keeps maintenance schedules, assets, reminders and household spending together. Local data is stored in SQLite behind Provider state management, wrapped in a dark neon-green interface that adapts from compact phones to tablets and foldables.',
+    highlights: [
+      'Offline-first architecture backed by SQLite local storage and Provider state management',
+      'Structured maintenance schedules with recurring tasks that auto-calculate the next due date',
+      'Any asset or product can be added with photo, brand, model, serial, location and warranty, linked to reminders',
+      'Expense tracking in 150 currencies across 255 countries with a searchable currency picker and category artwork',
+      'Local notifications with permission checks and timezone-safe scheduling',
+      'Statistics screen with year-to-date spending, monthly bars, category totals and a task-completion trend',
+      'Free + Premium model — rewarded ads are always user-initiated; PDF/CSV export, document vault and contractor directory are premium tools',
+      'Data-safety migrations (schema v17) that never delete rows',
+    ],
+    features: [
+      'Offline-first',
+      'SQLite',
+      'Provider',
+      'Maintenance schedules',
+      'Asset tracking',
+      'Local notifications',
+      '150 currencies',
+      'Spending charts',
+      'PDF & CSV export',
+      'Adaptive UI',
+      'Data-safe migrations',
+    ],
+    technologies: ['Flutter', 'Dart', 'SQLite', 'Provider', 'Google Mobile Ads', 'Local Notifications', 'Android'],
+    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.dftacademy.housecare',
+    preview: 'homecare',
+    accent: { from: '#A8E063', to: '#1E6B2E', glow: 'rgba(155, 230, 90, 0.30)' },
+    cover: '/projects/housecare/cover.webp',
+    screenshots: [],
+  },
+  {
+    slug: 'scrolless',
+    number: '05',
+    name: 'Scrolless',
+    category: 'Flutter Digital Wellbeing Application',
+    platform: 'Android',
+    tagline: 'A little less scroll. A little more life.',
+    description:
+      'A digital wellbeing app that turns screen-time awareness into small daily wins. Scrolless counts scrolls or short-video swipes per app, applies daily and per-app limits, and adds focus tools, bedtime mode and insight charts — with a rewarded-ad system that lets free users earn every feature.',
+    highlights: [
+      'Screen-time tracking that counts scrolls or short-video swipes per app',
+      'Daily usage limits and independent per-app caps — rewarded ads raise the free ceilings',
+      'Bedtime mode (22:00–07:00), custom focus timer and ad-free pass earned through rewarded ads',
+      'Quiet premium subscription via Google Play Billing removes ceilings and all ads',
+      'Banking and payment apps are protected from tracking while the accessibility service is on',
+      'Insights charts with weekly, monthly and yearly summaries and roll-up buckets',
+      'Friends invite system (up to 12 friends), leaderboard sync and a home-screen widget badge',
+      'JSON data export, full Tamil localization and guided onboarding with permission checks',
+    ],
+    features: [
+      'In-app scroll tracking',
+      'Daily limits',
+      'Per-app limits',
+      'Bedtime mode',
+      'Focus timer',
+      'Rewarded unlocks',
+      'Quiet premium',
+      'Play Billing',
+      'Insights charts',
+      'Banking protection',
+      'Tamil localization',
+      'JSON export',
+    ],
+    technologies: ['Flutter', 'Dart', 'Google Mobile Ads', 'Play Billing', 'Android Accessibility Service', 'Android'],
+    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.dftacademy.scrolless',
+    preview: 'wellbeing',
+    accent: { from: '#B7E04B', to: '#3A6B1F', glow: 'rgba(170, 220, 80, 0.30)' },
+    cover: '/projects/scrolless/cover.webp',
+    screenshots: [],
+  },
+  {
+    slug: 'flutter-gallery',
+    number: '06',
     name: 'Flutter Web Gallery',
     category: 'Flutter Web Application',
     platform: 'Web',

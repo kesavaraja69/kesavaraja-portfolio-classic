@@ -32,7 +32,7 @@ export function ProjectShowcase({ project, position }: ProjectShowcaseProps) {
     <article
       ref={spotlightRef}
       aria-labelledby={`project-${project.slug}-title`}
-      className="panel spotlight group relative overflow-hidden p-5 sm:p-7 lg:p-10"
+      className="panel spotlight group relative overflow-hidden p-5 transition-colors duration-500 hover:border-brand/25 sm:p-7 lg:p-10"
     >
       <div
         className={cn(
@@ -94,7 +94,7 @@ export function ProjectShowcase({ project, position }: ProjectShowcaseProps) {
               transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
               className="font-display text-[1.75rem] leading-none font-extrabold tracking-tight text-transparent"
               style={{
-                WebkitTextStroke: '1px rgba(66,165,245,0.55)',
+                WebkitTextStroke: `1px ${project.accent.from}99`,
               }}
               aria-hidden="true"
             >
